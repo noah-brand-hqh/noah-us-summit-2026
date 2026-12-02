@@ -357,6 +357,12 @@ html[lang=en] .reg h2,html[lang=en] .reg-btn{letter-spacing:.04em}
 .s-fig img{display:block;width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
 .s-fig::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,11,30,0) 55%,rgba(18,11,30,.55));pointer-events:none}
 .slot:hover .s-fig img{transform:scale(1.03)}
+.slot.has-bg{position:relative;overflow:hidden;isolation:isolate;margin-inline:-20px;padding-inline:20px;border-bottom-color:transparent;margin-bottom:1px}
+.s-fig.bg{position:absolute;inset:0;z-index:-1;margin:0;max-width:none;aspect-ratio:auto;border:0;background:none;pointer-events:none}
+.s-fig.bg img{opacity:.5;-webkit-mask-image:linear-gradient(90deg,transparent 18%,rgba(0,0,0,.55) 48%,#000 82%);mask-image:linear-gradient(90deg,transparent 18%,rgba(0,0,0,.55) 48%,#000 82%)}
+.s-fig.bg::after{background:linear-gradient(90deg,var(--ink) 20%,rgba(18,11,30,.35) 70%,rgba(18,11,30,.15)),linear-gradient(180deg,rgba(18,11,30,.35),rgba(18,11,30,0) 30%,rgba(18,11,30,0) 70%,rgba(18,11,30,.5))}
+.slot.has-bg:hover .s-fig.bg img{transform:scale(1.04)}
+@media (max-width:640px){.slot.has-bg{margin-inline:-16px;padding-inline:16px}.s-fig.bg img{opacity:.32;-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.35),#000 70%);mask-image:linear-gradient(90deg,rgba(0,0,0,.35),#000 70%)}.s-fig.bg::after{background:linear-gradient(90deg,rgba(18,11,30,.7),rgba(18,11,30,.3))}}
 .s-fig.big{max-width:none;aspect-ratio:21/9;margin-top:18px}
 .s-fig.big::after{background:linear-gradient(180deg,rgba(18,11,30,0) 35%,rgba(18,11,30,.85))}
 .s-fig figcaption{position:absolute;left:20px;bottom:16px;z-index:1;display:grid;gap:4px}
@@ -448,20 +454,20 @@ html[lang=en] .s-fig figcaption span{letter-spacing:.04em}
       <ul class="people"><li><b>Norah Wang</b><span>诺亚控股创始人、董事局主席</span></li></ul>
     </div>
   </div>
-  <div class="slot">
+  <div class="slot has-bg">
     <div class="time">10:30–11:00<small>主题分享</small></div>
     <div class="slot-body">
       <h3>美国硅谷投资回顾与前沿展望</h3>
       <ul class="people"><li><b>Byron Ye</b><span>Olive Partners Management 管理合伙人<img class="lg" src="img/logos/olive.png" alt="Olive" loading="lazy"></span></li></ul>
-      <figure class="s-fig"><img src="img/scenes/sv-hills.jpg" alt="晨光中的湾区丘陵" loading="lazy"></figure>
+      <figure class="s-fig bg" aria-hidden="true"><img src="img/scenes/sv-hills.jpg" alt="晨光中的湾区丘陵" loading="lazy"></figure>
     </div>
   </div>
-  <div class="slot">
+  <div class="slot has-bg">
     <div class="time">11:00–11:30<small>主题分享</small></div>
     <div class="slot-body">
       <h3>AI 新时代：变革浪潮与未来展望</h3>
       <ul class="people"><li><b>Tony Dim</b><span>BlackRock 首席 AI 投资组合负责人<img class="lg" src="img/logos/blackrock.svg" alt="BlackRock" loading="lazy"></span></li></ul>
-      <figure class="s-fig"><img src="img/scenes/ai-wave.jpg" alt="流动的数据粒子波浪" loading="lazy"></figure>
+      <figure class="s-fig bg" aria-hidden="true"><img src="img/scenes/ai-wave.jpg" alt="流动的数据粒子波浪" loading="lazy"></figure>
     </div>
   </div>
   <div class="slot">
@@ -504,20 +510,20 @@ html[lang=en] .s-fig figcaption span{letter-spacing:.04em}
       <ul class="people"><li><b>Drew</b><span>Goldman Sachs MMF 机构业务负责人<img class="lg lg-t" src="img/logos/goldman-sachs.svg" alt="Goldman Sachs" loading="lazy"></span></li></ul>
     </div>
   </div>
-  <div class="slot">
+  <div class="slot has-bg">
     <div class="time">16:15–16:45<small>主题分享</small></div>
     <div class="slot-body">
       <h3>数字资产新视野：探索 Crypto 投资机遇</h3>
       <ul class="people"><li><b>Anthony</b><span>Coinbase President<img class="lg" src="img/logos/coinbase.svg" alt="Coinbase" loading="lazy"></span></li></ul>
-      <figure class="s-fig"><img src="img/scenes/crypto.jpg" alt="金色的数字资产硬币" loading="lazy"></figure>
+      <figure class="s-fig bg" aria-hidden="true"><img src="img/scenes/crypto.jpg" alt="金色的数字资产硬币" loading="lazy"></figure>
     </div>
   </div>
-  <div class="slot">
+  <div class="slot has-bg">
     <div class="time">16:45–17:15<small>主题分享</small></div>
     <div class="slot-body">
       <h3>金融基础设施的进化：新一代银行的愿景</h3>
       <ul class="people"><li><b>Alex Du</b><span>Column COO<img class="lg" src="img/logos/column.svg" alt="Column" loading="lazy"></span></li></ul>
-      <figure class="s-fig"><img src="img/scenes/next-bank.jpg" alt="螺旋上升的抽象结构" loading="lazy"></figure>
+      <figure class="s-fig bg" aria-hidden="true"><img src="img/scenes/next-bank.jpg" alt="螺旋上升的抽象结构" loading="lazy"></figure>
     </div>
   </div>
 </section>
@@ -539,12 +545,12 @@ html[lang=en] .s-fig figcaption span{letter-spacing:.04em}
       <ul class="people"><li><b>Elise</b><span>Olive US 硅谷私募股权投资部 管理合伙人<img class="lg" src="img/logos/olive.png" alt="Olive" loading="lazy"></span></li></ul>
     </div>
   </div>
-  <div class="slot">
+  <div class="slot has-bg">
     <div class="time">10:00–10:45<small>主题分享</small></div>
     <div class="slot-body">
       <h3>主题待定</h3>
       <ul class="people"><li><b>翟氚</b><span>Olive US 纽约房地产投资部 投资董事<img class="lg" src="img/logos/olive.png" alt="Olive" loading="lazy"></span></li></ul>
-      <figure class="s-fig"><img src="img/scenes/ny-skyline.jpg" alt="暮色中的曼哈顿天际线" loading="lazy"></figure>
+      <figure class="s-fig bg" aria-hidden="true"><img src="img/scenes/ny-skyline.jpg" alt="暮色中的曼哈顿天际线" loading="lazy"></figure>
     </div>
   </div>
   <div class="slot">
