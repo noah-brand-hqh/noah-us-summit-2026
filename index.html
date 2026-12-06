@@ -439,21 +439,6 @@ html[lang=en] .s-fig figcaption span{letter-spacing:.04em}
 </nav>
 
 <main class="wrap">
-<section class="gallery" id="posters" aria-labelledby="g-h">
-  <div class="g-head">
-    <div>
-      <div class="eyebrow">Event Posters</div>
-      <h2 id="g-h">活动海报</h2>
-    </div>
-    <p>点击海报查看大图</p>
-  </div>
-  <div class="g-row">
-    <figure class="g-fig"><button class="g-item" type="button" data-poster="img/posters/ai-wealth.jpg" data-alt="下一轮财富增长，从硅谷寻找答案 海报"><img src="img/posters/ai-wealth.jpg" alt="下一轮财富增长，从硅谷寻找答案" loading="lazy"></button><figcaption><b>DEC 14–15 · 主题论坛</b><span>下一轮财富增长，从硅谷寻找答案</span></figcaption></figure>
-    <figure class="g-fig"><button class="g-item" type="button" data-poster="img/posters/family-legacy.jpg" data-alt="财富无界，传承有方 海报"><img src="img/posters/family-legacy.jpg" alt="财富无界，传承有方" loading="lazy"></button><figcaption><b>DEC 15 · 上午</b><span>财富无界，传承有方</span></figcaption></figure>
-    <figure class="g-fig"><button class="g-item" type="button" data-poster="img/posters/n-plus.jpg" data-alt="与时代的探索者同行，与未来的创造者相遇 海报"><img src="img/posters/n-plus.jpg" alt="与时代的探索者同行，与未来的创造者相遇" loading="lazy"></button><figcaption><b>DEC 15 · 下午 · N+ 私享</b><span>与时代的探索者同行，与未来的创造者相遇</span></figcaption></figure>
-  </div>
-</section>
-
 <section class="guests" id="guests" aria-labelledby="gw-h">
   <div class="g-head">
     <div>
@@ -475,7 +460,6 @@ html[lang=en] .s-fig figcaption span{letter-spacing:.04em}
       <div class="date">12月14日 · 星期一</div>
     </div>
   </div>
-  <button class="poster-btn day-pb" type="button" data-poster="img/posters/ai-wealth.jpg" data-alt="下一轮财富增长，从硅谷寻找答案 海报">查看海报</button>
   <div class="chap"><span>Morning · 主题分享</span></div>
   <div class="slot has-bg">
     <div class="time">09:30–10:20<small>主题分享</small></div>
@@ -588,7 +572,6 @@ html[lang=en] .s-fig figcaption span{letter-spacing:.04em}
       <div class="date">12月15日 · 星期二</div>
     </div>
   </div>
-  <button class="poster-btn day-pb" type="button" data-poster="img/posters/family-legacy.jpg" data-alt="财富无界，传承有方 海报">查看海报</button>
   <div class="chap"><span>Morning · 主题分享</span></div>
   <div class="slot has-bg">
     <div class="time">10:00–10:45<small>主题分享</small></div>
@@ -621,7 +604,6 @@ html[lang=en] .s-fig figcaption span{letter-spacing:.04em}
     </div>
   </div>
   <div class="chap" id="nplus"><span>Afternoon · N+Club 私享会 · 15:00–20:00</span></div>
-  <button class="poster-btn chap-pb" type="button" data-poster="img/posters/n-plus.jpg" data-alt="与时代的探索者同行，与未来的创造者相遇 海报">查看海报</button>
   <div class="slot has-bg">
     <div class="time">15:00–16:00<small>仅限受邀</small></div>
     <div class="slot-body">
@@ -693,24 +675,6 @@ html[lang=en] .s-fig figcaption span{letter-spacing:.04em}
   </div>
 </footer>
 
-<dialog class="lb" id="lb" aria-label="海报大图">
-  <button class="lb-x" id="lb-x" type="button">关闭 ✕</button>
-  <img id="lb-img" alt="">
-</dialog>
-
-<script>(function(){
-  var lb=document.getElementById('lb'), lbImg=document.getElementById('lb-img');
-  [].forEach.call(document.querySelectorAll('[data-poster]'),function(b){
-    b.addEventListener('click',function(){
-      lbImg.src=b.getAttribute('data-poster'); lbImg.alt=b.getAttribute('data-alt')||'';
-      try{ lb.showModal(); }catch(e){ lb.setAttribute('open',''); }
-    });
-  });
-  function closeLb(){ try{ lb.close(); }catch(e){ lb.removeAttribute('open'); } }
-  document.getElementById('lb-x').addEventListener('click',closeLb);
-  lb.addEventListener('click',function(e){ if(e.target===lb) closeLb(); });
-})();
-</script>
 <script>
 (function(){
   var feat=document.getElementById('gw-feat'), grid=document.getElementById('gw-grid');
